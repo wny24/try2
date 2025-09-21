@@ -1,2 +1,8 @@
+<<<<<<< HEAD
 hello world!
 hello2
+=======
+
+
+新增内容
+>>>>>>> test
